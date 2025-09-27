@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Internal CSS</title>
+<style>
+@font-face {
+   font-family: myFirstFont;
+   src: url('fonts/Samureix-Regular.ttf');
+}
+
+@font-face {
+   font-family: myFirstFont2;
+   src: url('fonts/Reflected.ttf');
+}
+@font-face {
+   font-family: myFirstFont3;
+   src: url('fonts/Road Summer.ttf');
+}
+
+
+::-moz-selection {
+    background-color: #FDD33C;
+    color: var(--solid-color);
+    -webkit-text-fill-color: var(--solid-color);
+}
+
+::-webkit-selection {
+    background-color: #FDD33C;
+    color:var(--solid-color);
+    -webkit-text-fill-color: var(--solid-color)
+}
+*{
+	margin:0;
+	padding:0;
+	box-sizing:border-box;
+	
+}
+
+body{
+	background-color:rgba(237, 232, 245, 0.9);
+	min-height:100vh;
+	width:100vw;
+}
+.container{
+	width:100vw;
+	height:100vh;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	gap:15px;
+	flex-wrap: wrap;
+	
+}
+.sub-section{
+	width:30%;
+	background-color:#fff;
+	box-shadow: rgba(136, 165, 191, 0.48) 6px 2px 16px 0px, rgba(255, 255, 255, 0.8) -6px -2px 16px 0px;
+	border-radius:10px;
+	transition:all 1s;
+	
+box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+	
+
+}
+.heading{
+	font-size:30px;
+	color:green;
+	font-family: myFirstFont;
+	box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+	border-radius:4px;
+}
+.bg{	
+	padding:10px;
+	width:100%;
+	height:100%;
+	background-position:100% 100%;
+background-image:url('https://images.unsplash.com/photo-1732535725600-f805d8b33c9c?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+	font-family: myFirstFont;
+	filter: grayscale(55%);
+	background-size: cover;
+
+}
+.one p{
+	color:black;
+	font-size:16px;
+	word-spacing:4px;
+	line-height:23px;
+	padding-top:23px;
+	
+}
+.one p:first-letter{
+	color:#fff;
+	font-size:30px;
+	font-weight:bolder;
+}
+.one h1{
+	padding:12px;
+	padding-top:20px;
+	text-align:center;
+}
+
+.headding2{
+font-family: myFirstFont2;
+	
+}
+.h3{
+	font-family: myFirstFont3;
+	color:rgba(217, 63, 76, .6);
+
+}
+
+.headding2{
+	text-align:left;
+	width:20%;
+	height:50%;
+	padding-left:4px;
+	padding-top:10px;
+	text-wrap:nowrap;
+	font-size:3vh;
+	text-wrap: nowrap;
+	text-orientation: mixed;
+	writing-mode: vertical-rl;
+	box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+	border-radius:4px;
+	
+
+}
+.para{
+	
+	padding:10px;
+	width:100%;
+	text-decoration:underline;
+	text-decoration-color: #ccc;
+	text-decoration-thickness: 2px;
+	text-underline-position: under;
+	line-height:19px;
+}
+
+.ubuntu-medium {
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+.text{
+	filter:greyscal(100%);
+}
+
+
+.headding-animation{
+	border-right:4px solid rgba(217, 63, 76, .6);
+	text-wrap: nowrap;
+	white-space: nowrap;
+	overflow: hidden;
+	animation: 
+    		typing 4s steps(30, end) infinite,
+    		cursor_blink 1s step-end infinite;
+	transition:all 4s;
+
+}
+.p3{
+padding:10px;s
+
+}
+
+@keyframes typing{
+0%{
+	width:0;
+}20%{
+	width:20%;
+}40%{
+	width:40%;
+}60%{
+	width:60%;
+}80%{
+	width:80%;
+}100%{
+	width:100%;
+}
+
+@keyframes cursor_blink{
+to,from{ border-color:transprant;}
+}50%{border-color:rgba(217, 63, 76, .6);}
+}
+.nunito-fonts {
+  font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+</style>
+<!--- font importing--->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+</style>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+</style>
+
+</head>
+<body>
+<div class="container">
+<!--- first section --->
+<div class="sub-section ">
+<div class="one bg">
+<h1 class="heading ">What is Lorem Ipsum?</h1>
+<p>
+Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.
+</p>
+</div>
+</div>
+
+<div class="sub-section ">
+<div class="two ">
+<div style="display:flex;width:100%; height:100%;">
+<h1 class="headding2 ">What is Lorem Ipsum?</h1>
+<div>
+<p class="para ubuntu-medium  ">
+Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.
+</p>
+</div>
+</div>
+
+
+</div>
+</div>
+<div class="sub-section">
+<div class="typewriter">
+<div style="padding:10px;">
+<h1 class="headding-animation h3">What is Lorem Ipsum?</h1>
+</div>
+
+<p class="text p3 nunito-fonts">
+Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.
+</p>
+</div>
+</div>
+</div>
+
+
+
+
+</body>
+</html>

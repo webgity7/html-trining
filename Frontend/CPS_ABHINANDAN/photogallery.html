@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Calcutta Public School > Photogallery</title>
+<style>
+*{
+	margin:0;
+	padding:0;
+	box-sizing:border-box;
+}
+body{
+ position:relative;
+ font-family: Verdana, sans-serif;
+ display:flex;
+	justify-content:center;
+
+
+}
+table{
+	border-collapse: collapse;
+	width:780px;
+	margin:0 auto;
+	position:absolute;
+	top:0;
+
+
+}
+h5,span,strong{color:#fff;font-size:13px;}
+td{vertical-align:top;}
+p{text-align:left; color:#fff; font-size:13px;line-height:19px; }
+a{text-decoration:none;}
+ul{list-style:none;}
+
+.top-section{
+	height:108px; widht:780px;
+	background-image:url('images/top.jpg');
+	background-repeat:no-repeat;
+}
+.menu{
+	background-image:url('images/extra.jpg');
+	width:159px;	
+}
+a:hover{
+	color:#fff !important;	
+}
+.content{
+	height:299px; width:374px;
+	background-image:url('images/bg_watermark.jpg');
+	background-repeat:no-repeat;
+}
+
+.right{
+	height:299px; width:247px;
+	background-image:url('images/right_img.jpg');
+}
+.footer{
+	height:27px; width:780px;
+	background-image:url('images/bottom_img.jpg')
+
+	}
+
+.menu ul li{
+	padding:0;
+	padding-left:15px;
+}
+.menu ul li{
+	padding:0;
+	padding-left:15px;
+}
+
+.menu ul li a{
+	font-size:10px;
+	color:#FED744;
+	font-weight:bold;
+}
+.menu ul li a:hover{
+	color:#fff;
+}
+.d-flex{
+	display:flex;
+}
+.d-inline{
+	display:inline;
+}
+.column{
+flex-direction: column;
+}
+
+.row{
+flex-direction: row;
+}
+.gap-8{
+gap:8px;
+}
+.d-block{
+	display:block;
+}
+.justify-content-center{
+justify-content:center;
+}
+.justify-content-between{
+justify-content: space-between;
+}
+.border{border:1px solid red;}
+.align-items-center{align-items: center;}
+
+.img-bottom img{
+margin-bottom:16px;
+}
+
+section{
+margin-bottom:10px;
+
+}
+
+.modal{
+width:780px;
+height:400px;
+background-color:#e0e0e0;
+margin:0px auto;
+margin-top:10px;
+position:fixed;
+top:144px;
+user-select: none;
+z-index:1;
+visibility: hidden;
+
+}
+.cross:hover{
+color: #FAD147 !important;
+}
+.pre:hover{
+color: #FAD147 !important;
+}
+.next:hover{
+color: #FAD147 !important;
+}
+.cross{
+position:absolute;
+right: -1px;
+top: -9px;
+cursor:pointer;
+font-size:30px;
+font-family: "wdxl-regular";
+font-weight: bolder;
+font-size: 40px;
+}
+h5,span,strong,pre{color:#fff; font-size:13px;}
+
+.pre{
+	position:absolute;
+	top:185px;
+	left:0px;
+	cursor:pointer;
+	font-family: "wdxl-regular";
+	font-size:30px;
+	font-weight:bold;
+}
+.next{
+	position:absolute;
+	top:185px;
+	right:0px;
+	cursor:pointer;
+	font-family: "wdxl-regular";
+	font-size:30px;
+	font-weight:bold;
+}
+.img-box{
+	width:460px;
+	height:300px;
+	
+	
+}
+.picture {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+
+.img-text{
+	width:600px;
+	padding:6px;
+	font-weight:bold;
+	font-size:26px;
+	text-align:center;
+	color:#fff;
+	padding-top:15px;
+	text-transform: uppercase;
+}
+
+
+.pointer{
+	cursor:pointer;
+}
+
+@font-face {
+  font-family: "wdxl-regular";
+  src:url("fonts/wdx-regular.ttf") ;
+}
+/*==============FONTS================*/
+
+
+</style>
+
+  <script src="js/jquery.js"></script>
+
+</head>
+<body>
+<section class="modal d-flex justify-content-center align-items-center  column " style="flex-wrap:wrap;">
+<span class="cross wdxl-regular" id="cross" style="color:#fff; ">&times;</span>
+<span class="wdxl-regular pre" style="color:#fff; font-size:30px;"></span>
+
+<span class="img-box d-flex justify-content-center ">
+<img align="center" src="images/stage.gif" class="picture"/> 
+</span>
+<p class="img-text"></p>
+<span class="wdxl-regular next" style="color:#fff; font-size:30px;"></span>
+</section>
+<table >
+<tbody>
+
+
+<tr>
+<td colspan="2" class="top-section" ></td>
+</tr>
+<!-- ROW ONE END -->
+
+<tr>
+
+<td class="menu" rowspan="2" style="padding:0 4px;" >
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="vision.html">Vision</a></li>
+<li><a href="history.html">History</a></li>
+<li><a href="location.html">Location</a></li>
+<li><a href="organisation.html">Organisation</a></li>
+<li><a href="curriculum.html">Curriculum</a></li>
+<li><a href="school-uniform.html">School Uniform</a></li>
+<li><a href="teaching-staff.html">Teaching Staff</a></li>
+<li><a href="facilities.html">Facilities</a></li>
+<li><a href="activities.html">Activities</a></li>
+<li><a href="rules.html">Rules</a></li>
+<li><a href="register-online.html">Register online</a></li>
+<li><a href="photogallery.html">Photogallery</a></li>
+<li><a href="contact-us.html">Contact Us</a></li>
+<li><a href="site-map.html">Site Map</a></li>
+</ul>
+</td>
+
+<td  style="font-weight:bold; display:flex; align-items:center; padding-left:12px; width:621px; height:34px; background-image: linear-gradient(to right,#06206D,#030F5B,#020854,#020854,#03115C,#042471,#082F7E);" >
+
+<span>
+<span class="page-headding" style=" display:block; padding:0 117px 2px 6px; font-size:14px; color:#FED744;">Photogallery</span>
+<span style="display:block; background-image: linear-gradient(to right,rgba(247, 243, 243, 0.17), rgba(247, 243, 243, 0.7) ,rgba(247, 243, 243, 0.17)); border-radius: 50%; width:176px; height:1px; "></span>
+</span>
+
+</td>
+
+</tr>
+<!-- ROW TWO END -->
+
+<tr>
+<td style="background-image:url('images/bg_watermark2.jpg'); width:621px; height:299px; background-position: 100% -10%; padding:20px 20px 20px 20px" >
+
+<h5 align="center">ANNUAL FUNCTION</h5>
+<br/>
+
+
+<section class="d-flex column">
+
+<section class="img-bottom d-flex justify-content-between" >
+<img align="left" class="pointer" src="images/stage.gif" alt="award giving ceremony" width="250px" height="164px"/>
+<img align="right" class="pointer" src="images/drama_4.gif" alt="Theater Program" width="250px" height="164px"/>
+</section>
+
+<section class="img-bottom d-flex justify-content-between" >
+<img align="left" class="pointer" src="images/drama_3.gif" alt="drama Program" width="250px" height="164px"/>
+<img align="right" class="pointer" src="images/dance.gif" alt="Dance Program" width="250px" height="164px"/>
+</section>
+
+<section class="img-bottom d-flex justify-content-between align-items-center ">
+<img align="left" class="pointer" src="images/drama2.gif" alt="gymnastic Program" width="250px" height="164px"/>
+<img align="right" class="pointer" src="images/boy.gif" alt="ours student" width="164px" height="250px"/>
+</section>
+
+<h5 class="d-block" align="center" style="margin-bottom:10px;">LABS</h5>
+<section class="img-bottom d-flex justify-content-between ">
+
+<section>
+<img align="left" class="pointer" src="images/lab_3.gif" alt="BIOLOGY LAB" width="250px" height="164px"/>
+<h5 align="center">BIOLOGY LAB</h5>
+</section>
+
+<section>
+<img align="right" class="pointer" src="images/lab_6.gif" alt="PHYSICS LAB" width="250x" height="164px"/>
+<h5 align="center">PHYSICS LAB</h5>
+</section>
+</section>
+</section>
+
+
+<section >
+<h5 align="center" style="margin-bottom:10px;" >RECTOR</h5>
+<section class="d-flex justify-content-center">
+<img src="images/pricipal.gif" class="pointer" align="center" alt="Rector" width="250px" height="164px"/>
+</section>
+
+</section>
+
+</td>
+</tr>
+<!-- ROW THREE END -->
+
+
+
+<td colspan="2" class="footer" style="padding-left:20px;">
+<strong style="color:#111; font-size:10px;"> Powered by </strong>
+<a href="https://www.google.com/" id="google" style="color:#111;font-weight:bold;font-size:10px;"  target="_blank">Google.com</a></td>
+</tr>
+<!-- ROW FOUR END -->
+
+</tbody>
+</table>
+
+<script>
+
+  // creating variable 
+  const modal = $(".modal");
+  const modalImg = $(".picture");
+  const modalText = $(".img-text");
+  const btnPrev = $(".pre");
+  const btnNext = $(".next");
+  const btnClose = $("#cross");
+  let images = [];
+  let currentIndex = -1;
+
+  // Hide modal on load
+  $(window).on("load", function () {
+     $('.modal').css('visibility','hidden');
+  });
+
+$(document).on('keydown', function(event) {
+    if (event.key === "Escape") {
+	   $('.modal').css('visibility','hidden');
+    }
+});
+
+
+
+
+  // Collect all images except the modal preview image
+  $("img").each(function () {
+    if (!$(this).hasClass("picture")) {
+      images.push({
+        src: $(this).attr("src"),
+        alt: $(this).attr("alt")
+      });
+		checkArrow(currentIndex);
+    }
+  });
+
+
+  // Function to display an image in the modal
+  function showImage(index) {
+    if (index >= 0 && index < images.length) {
+      modalImg.attr("src", images[index].src);
+      modalText.text(images[index].alt);
+      $('.modal').css('visibility','visible');
+    }
+  }
+
+
+  // Handle image click to open modal
+  $("img").click(function () {
+    if (!$(this).hasClass("picture")) {
+      const clickedSrc = $(this).attr("src");
+      currentIndex = images.findIndex(img => img.src === clickedSrc); 
+     
+    checkArrow(currentIndex);
+
+}
+  });
+
+	function checkArrow(currentIndex){
+		if(currentIndex=="0"){
+			$('.pre').html('');
+			$('.next').html('>');
+			showImage(currentIndex);
+		
+		}else if(currentIndex==(images.length-1)){
+			$('.pre').html('<');
+			$('.next').html('')
+			showImage(currentIndex);
+
+		}else{
+			$('.pre').html('<');
+			$('.next').html('>');
+			showImage(currentIndex);
+		}
+}
+
+
+
+
+  // Close modal
+  btnClose.click(function () {
+    modalImg.attr("src", "");
+    modalText.text("");
+   $('.modal').css('visibility','hidden');
+  });
+
+
+
+
+  
+
+  // Previous button (loop to last if first)
+
+  btnPrev.click(function () {
+  //currentIndex = (currentIndex - 1 + images.length) % images.length;
+
+  currentIndex = (currentIndex - 1 );
+  checkArrow(currentIndex);
+
+
+	
+  });
+
+
+  // Next button (loop to first if last)
+  btnNext.click(function () {
+    //currentIndex = (currentIndex + 1) % images.length;
+     
+    currentIndex = (currentIndex + 1);
+
+	checkArrow(currentIndex);
+
+    
+  });
+
+
+
+
+</script>
+</body>
+</html>

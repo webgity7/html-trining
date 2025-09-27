@@ -1,0 +1,1215 @@
+*{
+	margin:0;
+	padding:0;
+	box-sizing:border-box;	
+}
+
+.container{
+	width:100vw;
+	height:100vh;
+	/*background-color:#111;*/
+	padding:6px;
+	
+
+}
+.layout{
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	width:100%;
+	height:100%;
+	position:relative;
+}
+.layout-2{
+	display:flex;
+	width:100%;
+	height:100%;
+
+}
+
+.sub-container{
+	width:32%;
+	height:64%;
+	margin-left:6px;
+	
+	
+}
+
+/* --- 1 module--- */
+
+.box{
+	position:relative;
+	width:100%;
+	height:100%;
+	background-color:#fff;
+	cursor:pointar;
+}
+.bg{
+	width:100%;
+	height:100%;
+	position:absolute;
+	background-image:url('../images/background.avif');
+	background-size:cover;
+	transition:1s;
+	border-radius:15px;
+	box-shadow:0px 10px 10px;
+	
+}
+
+.box:hover .bg{
+	transform:perspective(20px) rotate(2deg) translateY(-50px);
+}
+
+.bird{
+	position:absolute;
+	width:20rem;
+	height:20rem;
+	background-size:100%;
+	background-repeat:no-repeat; 
+	animation-play-state:paused !important;
+	animation:gifAnimation 0.2s linear infinite; 
+
+}
+
+.box:hover .bird{
+	animation-play-state:running !important;
+	transform:translateY(-200px) translateX(-10px);
+}
+@keyframes gifAnimation{
+	from{background-image:url('../images/bird1.png');}
+	to{background-image:url('../images/bird2.png');}
+}
+
+/* --- 2 Module ---*/
+
+.a{
+	position :relative;
+	top:100px;
+	left:80px;
+	
+}
+
+
+
+
+.cubes {
+  width: 100%;
+  height: 100%;
+  transform: rotateX(60deg) rotateZ(-45deg);
+  backface-visibility: visible;
+  overflow: visible;
+  transform-style: preserve-3d;
+  perspective: 9000px;
+  
+}
+
+.cube,
+.large-shadow {
+  height: 10vmin;
+  width: 10vmin;
+  transform-style: preserve-3d;
+  backface-visibility: visible;
+  transform-origin: center center -0.5vmin;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.cube > .cube-wrap,
+.large-shadow > .cube-wrap {
+  animation: cube 4s infinite both;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  backface-visibility: visible;
+  transform-origin: center center -0.5vmin;
+  will-change: transform;
+}
+@keyframes cube {
+  from,
+  to,
+  20%,
+  60% {
+    animation-timing-function: step-start;
+    transform: none;
+  }
+  40% {
+    transform: rotateY(-1turn);
+  }
+}
+.cube[data-cube^="1"],
+.large-shadow[data-cube^="1"] {
+  top: calc(-10vmin - 2px);
+  --color-bg-top: #a0ebe8;
+  --color-bg-bottom: #89e4e4;
+  --color-fl-top: #4eafbc;
+  --color-fl-bottom: #43a5b2;
+}
+.cube[data-cube^="2"],
+.large-shadow[data-cube^="2"] {
+  --color-bg-top: #89e4e4;
+  --color-bg-bottom: #76dee5;
+  --color-fl-top: #43a5b2;
+  --color-fl-bottom: #3d93a9;
+}
+.cube[data-cube^="3"],
+.large-shadow[data-cube^="3"] {
+  top: calc(10vmin + 2px);
+  --color-bg-top: #76dee5;
+  --color-bg-bottom: #63d3d4;
+  --color-fl-top: #3d93a9;
+  --color-fl-bottom: #3b8d9f;
+}
+.cube[data-cube^="11"],
+.cube[data-cube^="21"],
+.cube[data-cube^="31"],
+.large-shadow[data-cube^="11"],
+.large-shadow[data-cube^="21"],
+.large-shadow[data-cube^="31"] {
+  left: calc(-10vmin - 2px);
+  --color-fr-top: #2d505f;
+  --color-fr-bottom: #2d4f63;
+}
+.cube[data-cube^="12"],
+.cube[data-cube^="22"],
+.cube[data-cube^="32"],
+.large-shadow[data-cube^="12"],
+.large-shadow[data-cube^="22"],
+.large-shadow[data-cube^="32"] {
+  --color-fr-top: #2d4f63;
+  --color-fr-bottom: #2a5262;
+}
+.cube[data-cube^="13"],
+.cube[data-cube^="23"],
+.cube[data-cube^="33"],
+.large-shadow[data-cube^="13"],
+.large-shadow[data-cube^="23"],
+.large-shadow[data-cube^="33"] {
+  left: calc(10vmin + 2px);
+  --color-fr-top: #2a5262;
+  --color-fr-bottom: #2a5467;
+}
+.cube[data-cube$="2"],
+.large-shadow[data-cube$="2"] {
+  transform: translateZ(calc(10vmin + 2px));
+}
+.cube[data-cube$="3"],
+.large-shadow[data-cube$="3"] {
+  transform: translateZ(calc(-10vmin - 2px));
+}
+
+.large-shadows {
+  transform: translateZ(-21vmin);
+}
+
+.large-shadow {
+  background: black;
+  height: 10vmin;
+  width: 10vmin;
+  transform-origin: top right;
+  animation: large-shadow 4s infinite both;
+  filter: var(--shadow-filter, blur(3vmin));
+  opacity: 0.2;
+  will-change: transform;
+}
+@keyframes large-shadow {
+  from,
+  80%,
+  to {
+    transform: scale(1.5, 3);
+  }
+  20% {
+    transform: scale(1.5, 2);
+  }
+  40%,
+  60% {
+    transform: scale(1.5, 5);
+  }
+  50% {
+    transform: scale(1, 5);
+  }
+}
+
+[class^="cube-"] {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: visible;
+  top: 0;
+  left: 0;
+}
+[class^="cube-"],
+[class^="cube-"]:before {
+  will-change: transform;
+  animation: any 4s infinite both;
+}
+[class^="cube-"]:before {
+  content: "";
+  display: block;
+  height: 100%;
+  background-color: inherit;
+}
+
+.cube-top {
+  animation-name: cube-top;
+  overflow: hidden;
+}
+.cube-top:before,
+.cube-top:after {
+  will-change: transform;
+}
+.cube-top:before {
+  background-image: linear-gradient(to bottom, #cbfeff, transparent),
+    linear-gradient(to bottom, var(--color-bg-top), var(--color-bg-bottom));
+  background-size: 2px 100%, auto;
+  background-repeat: no-repeat;
+}
+.cube-top:after {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #dff4f0;
+  animation: cube-top-flash 4s infinite both;
+}
+@keyframes cube-top-flash {
+  from,
+  50%,
+  60%,
+  to {
+    opacity: 0;
+  }
+  52% {
+    opacity: 0.9;
+  }
+}
+@keyframes cube-top {
+  20% {
+    transform: translateZ(-8vmin);
+  }
+  40%,
+  60%,
+  80% {
+    transform: none;
+  }
+}
+
+.cube-front-left {
+  transform-origin: left center;
+  transform: rotateY(90deg);
+  overflow: hidden;
+}
+.cube-front-left:before {
+  background-image: linear-gradient(
+      to bottom,
+      var(--color-fl-top),
+      var(--color-fl-bottom)
+    ),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.5), transparent 60%);
+  background-size: auto auto 1px 100%;
+  background-repeat: no-repeat;
+  transform-origin: right;
+  animation-name: cube-front-left;
+  will-change: transform;
+}
+@keyframes cube-front-left {
+  20% {
+    transform: scaleX(0.2);
+  }
+  40%,
+  60% {
+    transform: translateX(-8vmin) scaleX(0.2);
+  }
+  80% {
+    transform: none;
+  }
+}
+
+.cube-front-right {
+  transform-origin: bottom center;
+  transform: rotateX(90deg);
+}
+.cube-front-right:before {
+  background-image: linear-gradient(
+    to right,
+    var(--color-fr-top),
+    var(--color-fr-bottom)
+  );
+  transform-origin: top;
+  animation-name: cube-front-right;
+  will-change: transform;
+}
+@keyframes cube-front-right {
+  20% {
+    transform: scaleY(0.2);
+  }
+  40%,
+  60% {
+    transform: translateY(8vmin) scaleY(0.2);
+  }
+  80% {
+    transform: none;
+  }
+}
+
+.cube-bottom {
+  transform: translateZ(-10vmin);
+  background-image: linear-gradient(
+    to bottom,
+    var(--color-bg-top),
+    var(--color-bg-bottom)
+  );
+  animation-name: cube-bottom;
+}
+@keyframes cube-bottom {
+  from,
+  20%,
+  80%,
+  to {
+    transform: translateZ(calc(-10vmin + 1px)) scale(0.95);
+  }
+  40%,
+  60% {
+    transform: translateZ(-2vmin) scale(0.95);
+  }
+}
+.cube-bottom:after {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #dff4f0;
+  animation: cube-bottom-flash 4s infinite both;
+  will-change: transform;
+}
+@keyframes cube-bottom-flash {
+  from,
+  40%,
+  50%,
+  to {
+    opacity: 0;
+  }
+  45% {
+    opacity: 0.9;
+  }
+}
+
+[class^="shadow"] {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  filter: var(--shadow-filter, blur(20px));
+}
+[class^="shadow"],
+[class^="shadow"]:before {
+  will-change: transform;
+}
+[class^="shadow"]:before {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #214354;
+  opacity: 0.7;
+}
+
+.shadow-y {
+  animation: shadow-y 4s infinite both;
+}
+.shadow-y[data-cube^="11"],
+.shadow-y[data-cube^="21"] {
+  left: 10%;
+}
+.shadow-y[data-cube^="13"],
+.shadow-y[data-cube^="23"] {
+  left: -10%;
+}
+@keyframes shadow-y {
+  to,
+  40%,
+  60%,
+  80%,
+  from {
+    transform: translateY(-100%) scale(2, 0.75);
+  }
+  20% {
+    transform: scale(2, 1);
+  }
+}
+.shadow-y:before {
+  animation: shadow-y-inverse 4s infinite both;
+  transform-origin: top center;
+}
+@keyframes shadow-y-inverse {
+  to,
+  40%,
+  60%,
+  80%,
+  from {
+    opacity: 0.9;
+    transform: scale(2, 1);
+  }
+  20% {
+    opacity: 0;
+    transform: translateY(-100%) scale(2, 0.75);
+  }
+}
+
+.shadow-flip {
+  width: 2vmin;
+  height: 50%;
+  top: -1vmin;
+  left: calc(50% - 1vmin);
+  transform-origin: top center;
+  filter: var(--shadow-filter, blur(1vmin));
+  animation: shadow-flip 4s infinite both;
+  overflow: visible;
+}
+@keyframes shadow-flip {
+  from,
+  20%,
+  40%,
+  50%,
+  to {
+    transform: rotate(90deg);
+  }
+  45% {
+    transform: rotate(270deg);
+  }
+}
+.shadow-flip:before {
+  animation: shadow-flip-inverse 4s infinite both;
+  transform-origin: top center;
+  opacity: 0;
+}
+@keyframes shadow-flip-inverse {
+  from,
+  20%,
+  40%,
+  50%,
+  to {
+    transform: rotate(0deg);
+    opacity: 0;
+  }
+  45% {
+    transform: rotate(-180deg);
+    opacity: 0.6;
+  }
+}
+
+.shadow-z {
+  animation: shadow-z 4s infinite both;
+  overflow: visible;
+  will-change: transform;
+  transform-origin: top center;
+}
+.shadow-z[data-cube^="11"] {
+  --shadow-z-left: 50%;
+  --shadow-z-top: 50%;
+}
+.shadow-z[data-cube^="21"],
+.shadow-z[data-cube^="31"] {
+  --shadow-z-left: 50%;
+  --shadow-z-top: 0;
+}
+.shadow-z[data-cube^="32"] {
+  --shadow-z-left: 0;
+  --shadow-z-top: 0;
+  --shadow-x-scale: 2;
+}
+.shadow-z[data-cube^="33"] {
+  --shadow-z-left: -50%;
+  --shadow-z-top: 0;
+}
+@keyframes shadow-z {
+  from,
+  40%,
+  60%,
+  80%,
+  to {
+    transform: scale(var(--shadow-x-scale), 2);
+  }
+  20% {
+    transform: translateX(var(--shadow-z-left)) translateY(var(--shadow-z-top))
+      scale(calc(var(--shadow-x-scale, 1) / 2), 2);
+  }
+}
+.shadow-z:before {
+  animation: shadow-z-inverse 4s infinite both;
+}
+@keyframes shadow-z-inverse {
+  40%,
+  60% {
+    transform: translateX(var(--shadow-z-left)) translateY(var(--shadow-z-top))
+      scale(var(--shadow-x-scale, 1), 2);
+  }
+  45% {
+    opacity: 0;
+  }
+  from,
+  40%,
+  55% {
+    opacity: 0.5;
+  }
+  to {
+    opacity: 1;
+  }
+  from,
+  20%,
+  80%,
+  to {
+    transform: scale(2);
+  }
+}
+
+.cube[data-cube="111"] > .cube-wrap,
+.cube[data-cube="111"] > .cube-wrap:before,
+.cube[data-cube="111"] > .cube-wrap:after,
+.cube[data-cube="111"] > .cube-wrap > [class^="cube-"],
+.cube[data-cube="111"] > .cube-wrap > [class^="cube-"]:before,
+.cube[data-cube="111"] > .cube-wrap > [class^="cube-"]:after {
+  animation-delay: 131ms;
+}
+.cube[data-cube="111"] > .cube-wrap [class^="shadow-"] {
+  animation-delay: 131ms;
+}
+
+[class^="shadow-"][data-cube="111"]:before,
+.large-shadow[data-cube="111"] {
+  animation-delay: 131ms;
+}
+
+.cube[data-cube="112"] > .cube-wrap,
+.cube[data-cube="112"] > .cube-wrap:before,
+.cube[data-cube="112"] > .cube-wrap:after,
+.cube[data-cube="112"] > .cube-wrap > [class^="cube-"],
+.cube[data-cube="112"] > .cube-wrap > [class^="cube-"]:before,
+.cube[data-cube="112"] > .cube-wrap > [class^="cube-"]:after {
+  animation-delay: 231ms;
+}
+.cube[data-cube="112"] > .cube-wrap [class^="shadow-"] {
+  animation-delay: 231ms;
+}
+
+[class^="shadow-"][data-cube="112"]:before,
+.large-shadow[data-cube="112"] {
+  animation-delay: 231ms;
+}
+
+.cube[data-cube="113"] > .cube-wrap,
+.cube[data-cube="113"] > .cube-wrap:before,
+.cube[data-cube="113"] > .cube-wrap:after,
+.cube[data-cube="113"] > .cube-wrap > [class^="cube-"],
+.cube[data-cube="113"] > .cube-wrap > [class^="cube-"]:before,
+.cube[data-cube="113"] > .cube-wrap > [class^="cube-"]:after {
+  animation-delay: 262ms;
+}
+.cube[data-cube="113"] > .cube-wrap [class^="shadow-"] {
+  animation-delay: 262ms;
+}
+
+[class^="shadow-"][data-cube="113"]:before,
+.large-shadow[data-cube="113"] {
+  animation-delay: 262ms;
+}
+
+.cube[data-cube="121"] > .cube-wrap,
+.cube[data-cube="121"] > .cube-wrap:before,
+.cube[data-cube="121"] > .cube-wrap:after,
+.cube[data-cube="121"] > .cube-wrap > [class^="cube-"],
+.cube[data-cube="121"] > .cube-wrap > [class^="cube-"]:before,
+.cube[data-cube="121"] > .cube-wrap > [class^="cube-"]:after {
+  animation-delay: 257ms;
+}
+.cube[data-cube="121"] > .cube-wrap [class^="shadow-"] {
+  animation-delay: 257ms;
+}
+
+[class^="shadow-"][data-cube="121"]:before,
+.large-shadow[data-cube="121"] {
+  animation-delay: 257ms;
+}
+
+.cube[data-cube="122"] > .cube-wrap,
+.cube[data-cube="122"] > .cube-wrap:before,
+.cube[data-cube="122"] > .cube-wrap:after,
+.cube[data-cube="122"] > .cube-wrap > [class^="cube-"],
+.cube[data-cube="122"] > .cube-wrap > [class^="cube-"]:before,
+.cube[data-cube="122"] > .cube-wrap > [class^="cube-"]:after {
+  animation-delay: 293ms;
+}
+.cube[data-cube="122"] > .cube-wrap [class^="shadow-"] {
+  animation-delay: 293ms;
+}
+
+[class^="shadow-"][data-cube="122"]:before,
+.large-shadow[data-cube="122"] {
+  animation-delay: 293ms;
+}
+
+.cube[data-cube="123"] > .cube-wrap,
+.cube[data-cube="123"] > .cube-wrap:before,
+.cube[data-cube="123"] > .cube-wrap:after,
+.cube[data-cube="123"] > .cube-wrap > [class^="cube-"],
+.cube[data-cube="123"] > .cube-wrap > [class^="cube-"]:before,
+.cube[data-cube="123"] > .cube-wrap > [class^="cube-"]:after {
+  animation-delay: 238ms;
+}
+.cube[data-cube="123"] > .cube-wrap [class^="shadow-"] {
+  animation-delay: 238ms;
+}
+
+[class^="shadow-"][data-cube="123"]:before,
+.large-shadow[data-cube="123"] {
+  animation-delay: 238ms;
+}
+
+.cube[data-cube="131"] > .cube-wrap,
+.cube[data-cube="131"] > .cube-wrap:before,
+.cube[data-cube="131"] > .cube-wrap:after,
+.cube[data-cube="131"] > .cube-wrap > [class^="cube-"],
+.cube[data-cube="131"] > .cube-wrap > [class^="cube-"]:before,
+.cube[data-cube="131"] > .cube-wrap > [class^="cube-"]:after {
+  animation-delay: 184ms;
+}
+.cube[data-cube="131"] > .cube-wrap [class^="shadow-"] {
+  animation-delay: 184ms;
+}
+
+[class^="shadow-"][data-cube="131"]:before,
+.large-shadow[data-cube="131"] {
+  animation-delay: 184ms;
+}
+
+.cube[data-cube="132"] > .cube-wrap,
+.cube[data-cube="132"] > .cube-wrap:before,
+.cube[data-cube="132"] > .cube-wrap:after,
+.cube[data-cube="132"] > .cube-wrap > [class^="cube-"],
+.cube[data-cube="132"] > .cube-wrap > [class^="cube-"]:before,
+.cube[data-cube="132"] > .cube-wrap > [class^="cube-"]:after {
+  animation-delay: 95ms;
+}
+.cube[data-cube="132"] > .cube-wrap [class^="shadow-"] {
+  animation-delay: 95ms;
+}
+
+[class^="shadow-"][data-cube="132"]:before,
+.large-shadow[data-cube="132"] {
+  animation-delay: 95ms;
+}
+
+.cube[data-cube="133"] > .cube-wrap,
+.cube[data-cube="133"] > .cube-wrap:before,
+.cube[data-cube="133"] > .cube-wrap:after,
+.cube[data-cube="133"] > .cube-wrap > [class^="cube-"],
+.cube[data-cube="133"] > .cube-wrap > [class^="cube-"]:before,
+.cube[data-cube="133"] > .cube-wrap > [class^="cube-"]:after {
+  animation-delay: 178ms;
+}
+.cube[data-cube="133"] > .cube-wrap [class^="shadow-"] {
+  animation-delay: 178ms;
+}
+
+[class^="shadow-"][data-cube="133"]:before,
+.large-shadow[data-cube="133"] {
+  animation-delay: 178ms;
+}
+
+.cube[data-cube="211"] > .cube-wrap,
+.cube[data-cube="211"] > .cube-wrap:before,
+.cube[data-cube="211"] > .cube-wrap:after,
+.cube[data-cube="211"] > .cube-wrap > [class^="cube-"],
+.cube[data-cube="211"] > .cube-wrap > [class^="cube-"]:before,
+.cube[data-cube="211"] > .cube-wrap > [class^="cube-"]:after {
+  animation-delay: 116ms;
+}
+.cube[data-cube="211"] > .cube-wrap [class^="shadow-"] {
+  animation-delay: 116ms;
+}
+
+[class^="shadow-"][data-cube="211"]:before,
+.large-shadow[data-cube="211"] {
+  animation-delay: 116ms;
+}
+
+.cube[data-cube="212"] > .cube-wrap,
+.cube[data-cube="212"] > .cube-wrap:before,
+.cube[data-cube="212"] > .cube-wrap:after,
+.cube[data-cube="212"] > .cube-wrap > [class^="cube-"],
+.cube[data-cube="212"] > .cube-wrap > [class^="cube-"]:before,
+.cube[data-cube="212"] > .cube-wrap > [class^="cube-"]:after {
+  animation-delay: 293ms;
+}
+.cube[data-cube="212"] > .cube-wrap [class^="shadow-"] {
+  animation-delay: 293ms;
+}
+
+[class^="shadow-"][data-cube="212"]:before,
+.large-shadow[data-cube="212"] {
+  animation-delay: 293ms;
+}
+
+.cube[data-cube="213"] > .cube-wrap,
+.cube[data-cube="213"] > .cube-wrap:before,
+.cube[data-cube="213"] > .cube-wrap:after,
+.cube[data-cube="213"] > .cube-wrap > [class^="cube-"],
+.cube[data-cube="213"] > .cube-wrap > [class^="cube-"]:before,
+.cube[data-cube="213"] > .cube-wrap > [class^="cube-"]:after {
+  animation-delay: 256ms;
+}
+.cube[data-cube="213"] > .cube-wrap [class^="shadow-"] {
+  animation-delay: 256ms;
+}
+
+[class^="shadow-"][data-cube="213"]:before,
+.large-shadow[data-cube="213"] {
+  animation-delay: 256ms;
+}
+
+.cube[data-cube="221"] > .cube-wrap,
+.cube[data-cube="221"] > .cube-wrap:before,
+.cube[data-cube="221"] > .cube-wrap:after,
+.cube[data-cube="221"] > .cube-wrap > [class^="cube-"],
+.cube[data-cube="221"] > .cube-wrap > [class^="cube-"]:before,
+.cube[data-cube="221"] > .cube-wrap > [class^="cube-"]:after {
+  animation-delay: 173ms;
+}
+.cube[data-cube="221"] > .cube-wrap [class^="shadow-"] {
+  animation-delay: 173ms;
+}
+
+[class^="shadow-"][data-cube="221"]:before,
+.large-shadow[data-cube="221"] {
+  animation-delay: 173ms;
+}
+
+.cube[data-cube="222"] > .cube-wrap,
+.cube[data-cube="222"] > .cube-wrap:before,
+.cube[data-cube="222"] > .cube-wrap:after,
+.cube[data-cube="222"] > .cube-wrap > [class^="cube-"],
+.cube[data-cube="222"] > .cube-wrap > [class^="cube-"]:before,
+.cube[data-cube="222"] > .cube-wrap > [class^="cube-"]:after {
+  animation-delay: 75ms;
+}
+.cube[data-cube="222"] > .cube-wrap [class^="shadow-"] {
+  animation-delay: 75ms;
+}
+
+[class^="shadow-"][data-cube="222"]:before,
+.large-shadow[data-cube="222"] {
+  animation-delay: 75ms;
+}
+
+.cube[data-cube="223"] > .cube-wrap,
+.cube[data-cube="223"] > .cube-wrap:before,
+.cube[data-cube="223"] > .cube-wrap:after,
+.cube[data-cube="223"] > .cube-wrap > [class^="cube-"],
+.cube[data-cube="223"] > .cube-wrap > [class^="cube-"]:before,
+.cube[data-cube="223"] > .cube-wrap > [class^="cube-"]:after {
+  animation-delay: 71ms;
+}
+.cube[data-cube="223"] > .cube-wrap [class^="shadow-"] {
+  animation-delay: 71ms;
+}
+
+[class^="shadow-"][data-cube="223"]:before,
+.large-shadow[data-cube="223"] {
+  animation-delay: 71ms;
+}
+
+.cube[data-cube="231"] > .cube-wrap,
+.cube[data-cube="231"] > .cube-wrap:before,
+.cube[data-cube="231"] > .cube-wrap:after,
+.cube[data-cube="231"] > .cube-wrap > [class^="cube-"],
+.cube[data-cube="231"] > .cube-wrap > [class^="cube-"]:before,
+.cube[data-cube="231"] > .cube-wrap > [class^="cube-"]:after {
+  animation-delay: 296ms;
+}
+.cube[data-cube="231"] > .cube-wrap [class^="shadow-"] {
+  animation-delay: 296ms;
+}
+
+[class^="shadow-"][data-cube="231"]:before,
+.large-shadow[data-cube="231"] {
+  animation-delay: 296ms;
+}
+
+.cube[data-cube="232"] > .cube-wrap,
+.cube[data-cube="232"] > .cube-wrap:before,
+.cube[data-cube="232"] > .cube-wrap:after,
+.cube[data-cube="232"] > .cube-wrap > [class^="cube-"],
+.cube[data-cube="232"] > .cube-wrap > [class^="cube-"]:before,
+.cube[data-cube="232"] > .cube-wrap > [class^="cube-"]:after {
+  animation-delay: 209ms;
+}
+.cube[data-cube="232"] > .cube-wrap [class^="shadow-"] {
+  animation-delay: 209ms;
+}
+
+[class^="shadow-"][data-cube="232"]:before,
+.large-shadow[data-cube="232"] {
+  animation-delay: 209ms;
+}
+
+.cube[data-cube="233"] > .cube-wrap,
+.cube[data-cube="233"] > .cube-wrap:before,
+.cube[data-cube="233"] > .cube-wrap:after,
+.cube[data-cube="233"] > .cube-wrap > [class^="cube-"],
+.cube[data-cube="233"] > .cube-wrap > [class^="cube-"]:before,
+.cube[data-cube="233"] > .cube-wrap > [class^="cube-"]:after {
+  animation-delay: 181ms;
+}
+.cube[data-cube="233"] > .cube-wrap [class^="shadow-"] {
+  animation-delay: 181ms;
+}
+
+[class^="shadow-"][data-cube="233"]:before,
+.large-shadow[data-cube="233"] {
+  animation-delay: 181ms;
+}
+
+.cube[data-cube="311"] > .cube-wrap,
+.cube[data-cube="311"] > .cube-wrap:before,
+.cube[data-cube="311"] > .cube-wrap:after,
+.cube[data-cube="311"] > .cube-wrap > [class^="cube-"],
+.cube[data-cube="311"] > .cube-wrap > [class^="cube-"]:before,
+.cube[data-cube="311"] > .cube-wrap > [class^="cube-"]:after {
+  animation-delay: 22ms;
+}
+.cube[data-cube="311"] > .cube-wrap [class^="shadow-"] {
+  animation-delay: 22ms;
+}
+
+[class^="shadow-"][data-cube="311"]:before,
+.large-shadow[data-cube="311"] {
+  animation-delay: 22ms;
+}
+
+.cube[data-cube="312"] > .cube-wrap,
+.cube[data-cube="312"] > .cube-wrap:before,
+.cube[data-cube="312"] > .cube-wrap:after,
+.cube[data-cube="312"] > .cube-wrap > [class^="cube-"],
+.cube[data-cube="312"] > .cube-wrap > [class^="cube-"]:before,
+.cube[data-cube="312"] > .cube-wrap > [class^="cube-"]:after {
+  animation-delay: 88ms;
+}
+.cube[data-cube="312"] > .cube-wrap [class^="shadow-"] {
+  animation-delay: 88ms;
+}
+
+[class^="shadow-"][data-cube="312"]:before,
+.large-shadow[data-cube="312"] {
+  animation-delay: 88ms;
+}
+
+.cube[data-cube="313"] > .cube-wrap,
+.cube[data-cube="313"] > .cube-wrap:before,
+.cube[data-cube="313"] > .cube-wrap:after,
+.cube[data-cube="313"] > .cube-wrap > [class^="cube-"],
+.cube[data-cube="313"] > .cube-wrap > [class^="cube-"]:before,
+.cube[data-cube="313"] > .cube-wrap > [class^="cube-"]:after {
+  animation-delay: 94ms;
+}
+.cube[data-cube="313"] > .cube-wrap [class^="shadow-"] {
+  animation-delay: 94ms;
+}
+
+[class^="shadow-"][data-cube="313"]:before,
+.large-shadow[data-cube="313"] {
+  animation-delay: 94ms;
+}
+
+.cube[data-cube="321"] > .cube-wrap,
+.cube[data-cube="321"] > .cube-wrap:before,
+.cube[data-cube="321"] > .cube-wrap:after,
+.cube[data-cube="321"] > .cube-wrap > [class^="cube-"],
+.cube[data-cube="321"] > .cube-wrap > [class^="cube-"]:before,
+.cube[data-cube="321"] > .cube-wrap > [class^="cube-"]:after {
+  animation-delay: 165ms;
+}
+.cube[data-cube="321"] > .cube-wrap [class^="shadow-"] {
+  animation-delay: 165ms;
+}
+
+[class^="shadow-"][data-cube="321"]:before,
+.large-shadow[data-cube="321"] {
+  animation-delay: 165ms;
+}
+
+.cube[data-cube="322"] > .cube-wrap,
+.cube[data-cube="322"] > .cube-wrap:before,
+.cube[data-cube="322"] > .cube-wrap:after,
+.cube[data-cube="322"] > .cube-wrap > [class^="cube-"],
+.cube[data-cube="322"] > .cube-wrap > [class^="cube-"]:before,
+.cube[data-cube="322"] > .cube-wrap > [class^="cube-"]:after {
+  animation-delay: 252ms;
+}
+.cube[data-cube="322"] > .cube-wrap [class^="shadow-"] {
+  animation-delay: 252ms;
+}
+
+[class^="shadow-"][data-cube="322"]:before,
+.large-shadow[data-cube="322"] {
+  animation-delay: 252ms;
+}
+
+.cube[data-cube="323"] > .cube-wrap,
+.cube[data-cube="323"] > .cube-wrap:before,
+.cube[data-cube="323"] > .cube-wrap:after,
+.cube[data-cube="323"] > .cube-wrap > [class^="cube-"],
+.cube[data-cube="323"] > .cube-wrap > [class^="cube-"]:before,
+.cube[data-cube="323"] > .cube-wrap > [class^="cube-"]:after {
+  animation-delay: 265ms;
+}
+.cube[data-cube="323"] > .cube-wrap [class^="shadow-"] {
+  animation-delay: 265ms;
+}
+
+[class^="shadow-"][data-cube="323"]:before,
+.large-shadow[data-cube="323"] {
+  animation-delay: 265ms;
+}
+
+.cube[data-cube="331"] > .cube-wrap,
+.cube[data-cube="331"] > .cube-wrap:before,
+.cube[data-cube="331"] > .cube-wrap:after,
+.cube[data-cube="331"] > .cube-wrap > [class^="cube-"],
+.cube[data-cube="331"] > .cube-wrap > [class^="cube-"]:before,
+.cube[data-cube="331"] > .cube-wrap > [class^="cube-"]:after {
+  animation-delay: 193ms;
+}
+.cube[data-cube="331"] > .cube-wrap [class^="shadow-"] {
+  animation-delay: 193ms;
+}
+
+[class^="shadow-"][data-cube="331"]:before,
+.large-shadow[data-cube="331"] {
+  animation-delay: 193ms;
+}
+
+.cube[data-cube="332"] > .cube-wrap,
+.cube[data-cube="332"] > .cube-wrap:before,
+.cube[data-cube="332"] > .cube-wrap:after,
+.cube[data-cube="332"] > .cube-wrap > [class^="cube-"],
+.cube[data-cube="332"] > .cube-wrap > [class^="cube-"]:before,
+.cube[data-cube="332"] > .cube-wrap > [class^="cube-"]:after {
+  animation-delay: 86ms;
+}
+.cube[data-cube="332"] > .cube-wrap [class^="shadow-"] {
+  animation-delay: 86ms;
+}
+
+[class^="shadow-"][data-cube="332"]:before,
+.large-shadow[data-cube="332"] {
+  animation-delay: 86ms;
+}
+
+.cube[data-cube="333"] > .cube-wrap,
+.cube[data-cube="333"] > .cube-wrap:before,
+.cube[data-cube="333"] > .cube-wrap:after,
+.cube[data-cube="333"] > .cube-wrap > [class^="cube-"],
+.cube[data-cube="333"] > .cube-wrap > [class^="cube-"]:before,
+.cube[data-cube="333"] > .cube-wrap > [class^="cube-"]:after {
+  animation-delay: 17ms;
+}
+.cube[data-cube="333"] > .cube-wrap [class^="shadow-"] {
+  animation-delay: 17ms;
+}
+
+/* --- 3 module ---*/
+@import url("https://fonts.googleapis.com/css?family=Raleway:300,700,900");
+
+/*
+body {
+  background: #5444c4;
+  color: #FFF;
+  margin: 0;
+  font-family: "Raleway", sans-serif;
+  text-align: center;
+  letter-spacing: 0.08em;
+}
+*/
+b {
+  font-size: 28px;
+  color: #FFF;
+}
+
+
+.layout-3 {
+  width: 100%;
+  height: 100%;
+  background: #6cd2ff;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 19px 38px rgba(0, 0, 0, 0.3), 0 15px 12px rgba(0, 0, 0, 0.22);
+}
+
+
+.text {
+  position: absolute;
+  left: 50%;
+  top: 45%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #6cd2ff;
+  font-size: 64px;
+  font-weight: 900;
+}
+
+.liquid {
+  width: 120%;
+  height: 10px;
+  position: absolute;
+  top: -2%;
+  left: -10%;
+  background: #FFF;
+  border-radius: 10%;
+  animation: liquid 5s infinite;
+}
+
+.blobs {
+  filter: url("#goo");
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+.blobs .blob {
+  width: 30px;
+  height: 30px;
+  margin: 0 5px 0px 0;
+  background: #FFF;
+  border-radius: 50%;
+  position: absolute;
+  top: 0;
+  animation: drip_one 5s infinite;
+}
+.blobs .blob:nth-child(1) {
+  left: -14%;
+}
+.blobs .blob:nth-child(2) {
+  left: -1%;
+}
+.blobs .blob:nth-child(3) {
+  left: 12%;
+}
+.blobs .blob:nth-child(4) {
+  left: 25%;
+}
+.blobs .blob:nth-child(5) {
+  left: 38%;
+}
+.blobs .blob:nth-child(6) {
+  left: 51%;
+}
+.blobs .blob:nth-child(7) {
+  left: 64%;
+}
+.blobs .blob:nth-child(8) {
+  left: 77%;
+}
+.blobs .blob:nth-child(9) {
+  left: 90%;
+}
+.blobs .blob:nth-of-type(4n-7) {
+  width: 65px;
+  animation: drip_four 5s infinite;
+}
+.blobs .blob:nth-of-type(3n-2) {
+  width: 26px;
+}
+.blobs .blob:nth-of-type(2) {
+  width: 22px;
+}
+.blobs .blob:nth-of-type(8) {
+  animation: drip_five 5s infinite;
+}
+.blobs .blob:nth-of-type(4n+2) {
+  height: 56px;
+  animation: drip_two 5s infinite;
+}
+.blobs .blob:nth-of-type(6n-2) {
+  height: 42px;
+  animation: drip_three 5s infinite;
+}
+
+@keyframes drip_one {
+  from {
+    top: 0;
+  }
+  to {
+    top: 103%;
+  }
+}
+@keyframes drip_two {
+  from {
+    top: 0;
+  }
+  to {
+    top: 104%;
+  }
+}
+@keyframes drip_three {
+  from {
+    top: 0;
+    height: 52px;
+  }
+  to {
+    top: 102%;
+    height: 132px;
+  }
+}
+@keyframes drip_four {
+  from {
+    top: 0;
+    width: 65px;
+    height: 30px;
+  }
+  to {
+    top: 102%;
+    width: 75px;
+    height: 45px;
+  }
+}
+@keyframes drip_five {
+  from {
+    top: 0;
+    height: 30px;
+  }
+  to {
+    top: 102%;
+    height: 72px;
+  }
+}
+@keyframes liquid {
+  from {
+    height: 15px;
+  }
+  to {
+    height: 109%;
+  }
+}
+
+
+
+
+[class^="shadow-"][data-cube="333"]:before,
+.large-shadow[data-cube="333"] {
+  animation-delay: 17ms;
+}
+
+
+

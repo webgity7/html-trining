@@ -1,0 +1,1092 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Calcutta Public School > Register online</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Verdana, sans-serif;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 780px;
+      margin: 0 auto;
+    }
+
+    .errors-border {
+      border: 1px solid red !important;
+      outline: none;
+    }
+
+    h5,
+    span,
+    strong,
+    pre {
+      color: #fff;
+      font-size: 13px;
+    }
+
+    td {
+      vertical-align: top;
+    }
+
+    p {
+      text-align: left;
+      color: #fff;
+      font-size: 13px;
+      line-height: 19px;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    .top-section {
+      height: 108px;
+      widht: 780px;
+      background-image: url('images/top.jpg');
+      background-repeat: no-repeat;
+    }
+
+    .menu {
+      background-image: url('images/extra.jpg');
+      width: 159px;
+    }
+
+    a:hover {
+      color: #fff !important;
+    }
+
+    .content {
+      height: 299px;
+      width: 374px;
+      background-image: url('images/bg_watermark.jpg');
+      background-repeat: no-repeat;
+    }
+
+    .right {
+      height: 299px;
+      width: 247px;
+      background-image: url('images/right_img.jpg');
+    }
+
+    .footer {
+      height: 27px;
+      width: 780px;
+      background-image: url('images/bottom_img.jpg')
+    }
+
+    .menu ul li {
+      padding: 0;
+      padding-left: 15px;
+    }
+
+    .menu ul li {
+      padding: 0;
+      padding-left: 15px;
+    }
+
+    input {
+      color: #111;
+    }
+
+    .menu ul li a {
+      font-size: 10px;
+      color: #FED744;
+      font-weight: bold;
+    }
+
+    .menu ul li a:hover {
+      color: #fff;
+    }
+
+    #google:hover {
+      color: white;
+    }
+
+    .d-flex {
+      display: flex;
+    }
+
+    .justify-content-center {
+      justify-content: center;
+    }
+
+    .justify-content-between {
+      justify-content: space-between;
+    }
+
+    .justify-content-arround {
+      justify-content: space-around;
+    }
+
+    .justify-content-evenly {
+      justify-content: space-evenly;
+    }
+
+    .border {
+      border: 1px solid red;
+    }
+
+    .align-items-center {
+      align-items: center;
+    }
+
+    input {
+      width: 207px;
+      height: 18px;
+    }
+
+    textarea {
+      width: 207px;
+    }
+
+    .d-block {
+      display: block;
+    }
+
+    .cash-payment {
+      width: 67px;
+      height: 20px;
+    }
+
+    .cheque-payment {
+      width: 67px;
+      height: 20px;
+    }
+
+    .dd-payment {
+      width: 67px;
+      height: 20px;
+    }
+
+    .d-inline {
+      display: inline;
+    }
+
+    .column {
+      flex-direction: column;
+    }
+
+    input,
+    textarea,
+    select {
+      border: 1px solid #ccc;
+    }
+
+    .row {
+      flex-direction: row;
+    }
+
+    .gap-8 {
+      gap: 8px;
+    }
+
+    .payment-container {
+      width: 100%;
+    }
+
+    .payment-container section {
+      margin: 2px 0;
+    }
+
+    input:disabled {
+      cursor: not-allowed;
+    }
+
+    .span-width {
+      width: 50%;
+    }
+
+    .error {
+      color: red;
+      font-weight: bolder;
+      font-size: 10px;
+      padding: 2px;
+
+    }
+    input,textarea{
+      text-transform:uppercase;
+      outline:none;
+    }
+  </style>
+<script src="js/jquery.js"></script>
+<script src="js/jquery.validate.js"></script>
+</head>
+
+<body>
+  <table>
+    <tbody>
+
+
+      <tr>
+        <td colspan="2" class="top-section"></td>
+      </tr>
+      <!-- ROW ONE END -->
+
+
+      <tr>
+
+        <td class="menu" rowspan="2" style="padding:0 4px;">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="vision.html">Vision</a></li>
+            <li><a href="history.html">History</a></li>
+            <li><a href="location.html">Location</a></li>
+            <li><a href="organisation.html">Organisation</a></li>
+            <li><a href="curriculum.html">Curriculum</a></li>
+            <li><a href="school-uniform.html">School Uniform</a></li>
+            <li><a href="teaching-staff.html">Teaching Staff</a></li>
+            <li><a href="facilities.html">Facilities</a></li>
+            <li><a href="activities.html">Activities</a></li>
+            <li><a href="rules.html">Rules</a></li>
+            <li><a href="register-online.html">Register online</a></li>
+            <li><a href="photogallery.html">Photogallery</a></li>
+            <li><a href="contact-us.html">Contact Us</a></li>
+            <li><a href="site-map.html">Site Map</a></li>
+          </ul>
+        </td>
+
+        <td
+          style="font-weight:bold; display:flex; align-items:center; padding-left:12px; width:621px; height:34px; background-image: linear-gradient(to right,#06206D,#030F5B,#020854,#020854,#03115C,#042471,#082F7E);">
+
+          <span>
+            <span class="page-headding"
+              style=" display:block; padding:0 117px 2px 6px; font-size:14px; color:#FED744;">Register online</span>
+            <span
+              style="display:block;background-image: linear-gradient(to right,rgba(247, 243, 243, 0.17), rgba(247, 243, 243, 0.7) ,rgba(247, 243, 243, 0.17)); border-radius: 50%; width:176px; height:1px; "></span>
+          </span>
+
+        </td>
+
+      </tr>
+      <!-- ROW TWO END -->
+
+      <tr>
+        <td
+          style="background-image:url('images/bg_watermark2.jpg'); width:621px; height:299px; background-position: 100% -8%; padding:20px">
+
+
+          <form action="#" method="get" id="register" name="register" autocomplete="off" spellcheck="false">
+            <p>Instruction to fill in the form :</p><br />
+            <p>Fill in the form and click the submit button to mail this page to us.
+              Click the Reset button to clear the content of the form.</p><br />
+            <span class="d-flex   ">
+              <span class="span-width">
+                <p>Name of the student</p>
+                <p>(Use Block Letters)</p>
+              </span>
+              <span class="d-flex column">
+                <input name="sname" id="sname" type="text"  />
+                <small class="error" for="sname"></small>
+              </span>
+            </span>
+            <br />
+            <span class="d-flex   align-items-center">
+              <span class="span-width">
+                <p>Admission to Class</p>
+              </span>
+              <span class="d-flex">
+                <select name="class">
+                  <option>Lower Nursery</option>
+                  <option>Upper Nursery</option>
+                  <option>Transition</option>
+                  <option>Class I</option>
+                  <option>Class II</option>
+                  <option>Class III</option>
+                  <option>Class IV</option>
+                  <option>Class V</option>
+                  <option>Class VI</option>
+                  <option>Class VII</option>
+                  <option>Class VIII</option>
+                  <option>IX</option>
+                  <option>XI-Arts</option>
+                  <option>XI-Science</option>
+                  <option>XI-Commerce</option>
+                </select>
+              </span>
+            </span>
+            <br />
+            <span class="d-flex  align-items-center">
+              <span class="span-width">
+                <p>For Academic Year</p>
+              </span>
+              <span>
+                <strong>March</strong>
+                <select name="year">
+                  <option>2000</option>
+                  <option>2001</option>
+                  <option>2002</option>
+                  <option>2003</option>
+                  <option>2004</option>
+                  <option>2005</option>
+                  <option>2006</option>
+                  <option>2007</option>
+                  <option>2008</option>
+                  <option>2009</option>
+                  <option>2010</option>
+                </select>
+                <small class="error" for="year"></small>
+              </span>
+            </span>
+            <br />
+            <span class="d-flex   align-items-center">
+              <span class="span-width">
+                <p>Select Date Of Birth</p>
+              </span>
+              <span>
+                <p class="d-flex " style="justify-content: space-around;">
+                  <strong>Year</strong> <strong>Month</strong> <strong>Day</strong>
+                </p>
+                <span>
+                  <select name="year">
+                    <option>1980</option>
+                    <option>1981</option>
+                    <option>1982</option>
+                    <option>1983</option>
+                    <option>1984</option>
+                    <option>1985</option>
+                    <option>1986</option>
+                    <option>1987</option>
+                    <option>1988</option>
+                    <option>1989</option>
+                    <option>1990</option>
+                    <option>1991</option>
+                    <option>1992</option>
+                    <option>1993</option>
+                    <option>1994</option>
+                    <option>1995</option>
+                    <option>1996</option>
+                    <option>1997</option>
+                    <option>1998</option>
+                    <option>1999</option>
+                    <option>2000</option>
+                    <option>2001</option>
+                    <option>2002</option>
+                    <option>2003</option>
+                    <option>2004</option>
+                    <option>2005</option>
+                    <option>2006</option>
+                    <option>2007</option>
+                    <option>2008</option>
+                    <option>2009</option>
+                    <option>2010</option>
+                  </select>
+
+
+                  <select name="month">
+                    <option>January</option>
+                    <option>February</option>
+                    <option>March</option>
+                    <option>April</option>
+                    <option>May</option>
+                    <option>June</option>
+                    <option>July</option>
+                    <option>August</option>
+                    <option>September</option>
+                    <option>October</option>
+                    <option>November</option>
+                    <option>December</option>
+                  </select>
+                  <select name="day">
+                    <option>1</option>
+                    <option>2</option>
+                    <option>3</option>
+                    <option>4</option>
+                    <option>5</option>
+                    <option>6</option>
+                    <option>7</option>
+                    <option>8</option>
+                    <option>9</option>
+                    <option>10</option>
+                    <option>11</option>
+                    <option>12</option>
+                    <option>13</option>
+                    <option>14</option>
+                    <option>15</option>
+                    <option>16</option>
+                    <option>17</option>
+                    <option>18</option>
+                    <option>19</option>
+                    <option>20</option>
+                    <option>21</option>
+                    <option>22</option>
+                    <option>23</option>
+                    <option>24</option>
+                    <option>25</option>
+                    <option>26</option>
+                    <option>27</option>
+                    <option>28</option>
+                    <option>29</option>
+                    <option>30</option>
+                    <option>31</option>
+                  </select>
+
+
+
+
+
+
+
+
+
+
+
+
+
+                  <!--span class="d-flex" style="gap:2px;">
+<strong>Year</strong>
+<select name="year" >
+  <option >1980</option>
+  <option >1981</option>
+  <option >1982</option>
+  <option >1983</option>
+  <option >1984</option>
+  <option >1985</option>
+  <option >1986</option>
+  <option >1987</option>
+  <option >1988</option>
+  <option >1989</option>
+  <option >1990</option>
+  <option >1991</option>
+  <option >1992</option>
+  <option >1993</option>
+  <option >1994</option>
+  <option >1995</option>
+  <option >1996</option>
+  <option >1997</option>
+  <option >1998</option>
+  <option >1999</option>
+  <option >2000</option>
+  <option >2001</option>
+  <option >2002</option>
+  <option >2003</option>
+  <option >2004</option>
+  <option >2005</option>
+  <option >2006</option>
+  <option >2007</option>
+  <option >2008</option>
+  <option >2009</option>
+  <option >2010</option>
+</select>
+<strong>Month</strong>
+<select name="month" >
+  <option >January</option>
+  <option >February</option>
+  <option >March</option>
+  <option >April</option>
+  <option >May</option>
+  <option >June</option>
+  <option >July</option>
+  <option >August</option>
+  <option >September</option>
+  <option >October</option>
+  <option >November</option>
+  <option >December</option>
+</select>
+<strong>Day</strong>
+<select name="day" >
+  <option >1</option>
+  <option >2</option>
+  <option >3</option>
+  <option >4</option>
+  <option >5</option>
+  <option >6</option>
+  <option >7</option>
+  <option >8</option>
+  <option >9</option>
+  <option >10</option>
+  <option >11</option>
+  <option >12</option>
+  <option >13</option>
+  <option >14</option>
+  <option >15</option>
+  <option >16</option>
+  <option >17</option>
+  <option >18</option>
+  <option >19</option>
+  <option >20</option>
+  <option >21</option>
+  <option >22</option>
+  <option >23</option>
+  <option >24</option>
+  <option >25</option>
+  <option >26</option>
+  <option >27</option>
+  <option >28</option>
+  <option >29</option>
+  <option >30</option>
+  <option >31</option>
+</select-->
+                </span>
+              </span>
+            </span>
+            <br />
+
+            <span class="d-flex align-items-center">
+              <span class="span-width">
+                <p>Place Of Birth</p>
+              </span>
+              <span class="d-flex column">
+                <input id="pob" name="pob" type="text" />
+                <small class="error" for="pob"></small>
+              </span>
+            </span>
+            <br />
+
+            <span class="d-flex   align-items-center">
+              <span class="span-width">
+                <p>Father's Full Name</p>
+              </span>
+              <span class="d-flex column">
+                <input id="fname" name="fname" type="text" />
+                <small class="error" for="fname"></small>
+              </span>
+            </span>
+            <br />
+
+            <span class="d-flex   align-items-center">
+              <span class="span-width">
+                <p>Mother's Full Name</p>
+              </span>
+              <span class="d-flex column">
+                <input id="mname" name="mname" type="text" />
+                <small class="error" for="mname"></small>
+              </span>
+            </span>
+            <br />
+
+
+            <span class="d-flex align-items-center">
+              <span class="span-width">
+                <p>Residence Address</p>
+              </span>
+
+              <span class="d-flex column">
+                <textarea name="resiAdd" id="resiAdd" minlength="4"></textarea>
+                <small class="error" for="resiAdd"></small>
+              </span>
+            </span>
+            <br />
+
+            <span class="d-flex   align-items-center">
+              <span class="span-width">
+                <p>City</p>
+              </span>
+              <span class="d-flex column">
+                <input id="city" name="city" type="text" />
+                <small class="error" for="city"></small>
+              </span>
+            </span>
+            <br />
+            <span class="d-flex   align-items-center">
+              <span class="span-width">
+                <p>State</p>
+              </span>
+              <span class="d-flex column">
+                <input id="state" name="state" type="text" />
+                <small class="error" for="state"></small>
+              </span>
+            </span>
+            <br />
+            <span class="d-flex   align-items-center">
+              <span class="span-width">
+                <p>Pincode</p>
+              </span>
+              <span class="d-flex column">
+                <input id="pincode" name="pincode" size="6" maxlength="6" type="text" />
+                <small class="error" for="pincode"></small>
+              </span>
+            </span>
+            <br />
+
+            <span class="d-flex   align-items-center">
+              <span class="span-width">
+                <p>Phone(R) (With STD Code)</p>
+              </span>
+              <span class="d-flex column">
+                <input name="phone" id="phone" type="number" size="10" maxlength="10" />
+                <small class="error" for="phone"></small>
+              </span>
+
+            </span>
+            <br />
+
+            <span class="d-flex  align-items-center">
+              <span class="span-width">
+                <p>E-mail</p>
+              </span>
+              <span class="d-flex column">
+                <input id="email" name="email" type="email" />
+                <small class="error" for="email"></small>
+              </span>
+            </span>
+            <br />
+
+            <span class="d-flex   align-items-center">
+              <span class="span-width">
+                <p>Father's Occupation</p>
+              </span>
+              <span class="d-flex column">
+                <input id="focc" name="focc" type="text" />
+                <small class="error" for="focc"></small>
+              </span>
+            </span>
+            <br />
+
+            <span class="d-flex  align-items-center">
+              <span class="span-width">
+                <p>Office Addres</p>
+              </span>
+              <span class="d-flex column">
+                <textarea id="oAdd" name="oAdd"></textarea>
+                <small class="error" for="oAdd"></small>
+              </span>
+
+            </span>
+            <br />
+
+
+            <span class="d-flex   align-items-center">
+              <span class="span-width">
+                <p>Phone(O) (With STD Code)</p>
+              </span>
+              <span class="d-flex column">
+                <input name="phoneO" id="phoneO" type="number" size="10" maxlength="10" />
+                <small class="error" for="phoneO"></small>
+              </span>
+            </span>
+            <br />
+
+            <span class="d-flex   align-items-center">
+              <span class="span-width">
+                <p>Local Guardian's Name</p>
+              </span>
+              <span class="d-flex column">
+                <input name="lGuardian" id="lGuardian" type="text" />
+                <small class="error" for="lGuardian"></small>
+              </span>
+            </span>
+            <br />
+
+            <span class="d-flex align-items-center">
+              <span class="span-width">
+                <p>Nationality Of Parents</p>
+              </span>
+              <span class="d-flex column">
+                <input name="nationality" id="nationality" type="text" />
+                <small class="error" for="nationality"></small>
+              </span>
+            </span>
+            <br />
+
+            <span class="d-flex  align-items-center">
+              <span class="span-width">
+                <p>Name Of School Last Attended</p>
+              </span>
+              <span class="d-flex column">
+                <input name="lastSchool" id="lastSchool" type="text" />
+                <small class="error" for="lastSchool"></small>
+              </span>
+            </span>
+            <br />
+
+            <span class="d-flex   align-items-center">
+              <span class="span-width">
+                <p>Address Of School Last Attended</p>
+              </span>
+
+              <span class="d-flex column">
+                <textarea name="lastSchoolAdd" id="lastSchoolAdd" minlength="4"></textarea>
+                <small class="error" for="lastSchoolAdd"></small>
+              </span>
+            </span>
+            <br />
+
+            <span class="d-flex   align-items-center">
+              <span class="span-width">
+                <p>Class Studied</p>
+              </span>
+              <select name="class">
+                <option>Lower Nursery</option>
+                <option>Upper Nursery</option>
+                <option>Transition</option>
+                <option>Class I</option>
+                <option>Class II</option>
+                <option>Class III</option>
+                <option>Class IV</option>
+                <option>Class V</option>
+                <option>Class VI</option>
+                <option>Class VII</option>
+                <option>Class VIII</option>
+                <option>IX</option>
+                <option>XI-Arts</option>
+                <option>XI-Science</option>
+                <option>XI-Commerce</option>
+              </select>
+            </span>
+            <br />
+
+            <span class="d-flex   align-items-center">
+              <span class="span-width">
+                <p>Rank In Class</p>
+              </span>
+              <span class="d-flex column">
+                <input id="rank" name="rank" type="number" />
+                <small class="error" for="rank"></small>
+              </span>
+
+            </span>
+            <br />
+
+
+            <section class="payment-container">
+
+
+
+
+              <section class="d-flex justify-content-evenly" style="gap:10px "><!--container-->
+
+                <section><!-- box1-->
+
+                  <section class="d-flex align-items-center gap-8">
+                    <input type="radio" name="payment" value="CASH" style="width:initial;"
+                      />
+                    <p class="d-inline">CASH</p>
+                  </section>
+                  <section class="d-flex align-items-center justify-content-between gap-8">
+                    <p>Amount</p>
+                    <span class="d-flex column">
+                      <input type="number" class="cash-payment" name="cashAmount" id="cashAmount" disabled />
+
+                    </span>
+
+                  </section>
+                </section><!--box1 end-->
+
+
+                <section><!-- box2-->
+                  <section class="d-flex align-items-center gap-8">
+                    <input type="radio" value="CHEQUE" name="payment" style="width:initial;"
+                      />
+                    <p class="d-inline" style="text-align:center; line-height:20px;">CHEQUE</p>
+                    <small class="error" for="payment"></small>
+                  </section>
+
+                  <section class="d-flex justify-content-between align-items-center gap-8" style="flex-wrap:wrap;">
+                    <p class="d-inline">CHEQUE NO</p><input type="text" class="cheque-payment" name="chNo" id="chNo"
+                      disabled />
+                  </section>
+
+                  <section class="d-flex justify-content-between align-items-center  gap-8">
+                    <p class="d-inline">CHEQUE DATE</p><input type="text" class="cheque-payment" name="chdate"
+                      id="chdate" disabled />
+                  </section>
+
+                  <section class="d-flex justify-content-between align-items-center gap-8 ">
+                    <p class="d-inline">BANK NAME</p><input type="text" class="cheque-payment" name="bankName"
+                      id="bankName" disabled />
+                  </section>
+
+                  <section class="d-flex justify-content-between align-items-center gap-8">
+                    <p class="d-inline">BRANCH</p><input type="text" class="cheque-payment" name="chBranch"
+                      id="chBranch" disabled />
+                  </section>
+                  <section class="d-flex justify-content-between align-items-center gap-8">
+                    <p class="d-inline">AMOUNT</p><input type="text" class="cheque-payment" id="chAmount"
+                      name="chAmount" disabled />
+                  </section>
+                </section>
+
+
+                <section><!-- box3-->
+
+                  <section class="d-flex align-items-center justify-content-between">
+                    <input type="radio" value="DD" name="payment" style="width:initial;" 
+                      checked />
+                    <p class="d-inline" style="text-align:center; line-height:20px;">DEMAND DRAFT</p>
+                  </section>
+
+                  <section class="d-flex align-items-center justify-content-between " style="flex-wrap:wrap;">
+                    <p class="d-inline">DD NO</p>
+
+                    <input type="text" class="dd-payment" id="ddno" name="ddno" />
+                  </section>
+
+                  <section class="d-flex align-items-center justify-content-between">
+                    <p class="d-inline">DD</p><input type="text" class="dd-payment" id="dd" name="dd" />
+                  </section>
+
+                  <section class="d-flex align-items-center justify-content-between">
+                    <p class="d-inline">DATE</p><input type="text" class="dd-payment" name="ddDate" id="ddDate" />
+                  </section>
+                  <section class="d-flex align-items-center justify-content-between">
+                    <p class="d-inline"> BANK</p><input type="text" class="dd-payment" name="ddBank" id="ddBank" />
+                  </section>
+                  <section class="d-flex align-items-center justify-content-between">
+                    <p class="d-inline">NAME</p><input type="text" class="dd-payment" id="ddName" name="ddName" />
+                  </section>
+
+                  <section class="d-flex align-items-center justify-content-between">
+                    <p class="d-inline">BRANCH</p><input type="text" class="dd-payment" id="ddBranch" name="ddBranch" />
+                  </section>
+
+                  <section class="d-flex align-items-center justify-content-between ">
+                    <p class="d-inline">AMOUNT</p><input type="text" class="dd-payment" id="ddAmount" name="ddAmount" />
+                  </section>
+                </section>
+              </section>
+              <section class="d-flex column align-items-center">
+                <small class="error" for="cashAmount"></small>
+                <small class="error" for="chNo"></small>
+                <small class="error" for="chdate"></small>
+                <small class="error" for="bankName"></small>
+                <small class="error" for="chBranch"></small>
+                <small class="error" for="chAmount"></small>
+                <small class="error" for="ddno"></small>
+                <small class="error" for="dd"></small>
+                <small class="error" for="ddDate"></small>
+                <small class="error" for="ddBank"></small>
+                <small class="error" for="ddName"></small>
+                <small class="error" for="ddBranch"></small>
+                <small class="error" for="ddAmount"></small>
+              </section>
+            </section>
+
+            <br />
+
+
+            <p>I agree to the terms and rules as laid down in the prospectus, and I am prepared to leave the school a
+              free hand in deciding which class the applicant is to join at CALCUTTA PUBLIC SCHOOL. I further agree to
+              abide by the school regulations and programme and alteration made therein by the management. </p>
+            <br />
+
+            <p>
+              Note: Application form to be filled in and sent online.</p>
+            <p style="margin-left:40px;">A DD of Rs 100 and two passport size photographs to be sent by post.</p>
+            <h5>DD should be in favor of CALCUTTA PUBLIC SCHOOL Payable at Kolkata.</h5>
+            <br /><br />
+            <section class="d-flex justify-content-center" style="gap:96px;">
+              <button type="submit" name="submit">Submit</button>
+              <button type="reset" id="formReset" name="reset" >Reset</button>
+            </section>
+        </td>
+      </tr>
+      <!-- ROW THREE END -->
+      <td colspan="2" class="footer" style="padding-left:20px;">
+        <strong style="color:#111; font-size:10px;"> Powered by </strong>
+        <a href="https://www.google.com/" id="google" style="color:#111;font-weight:bold;font-size:10px;"
+          target="_blank">Google.com</a>
+      </td>
+      </tr>
+      <!-- ROW FOUR END -->
+
+    </tbody>
+  </table>
+  <script>
+    $(function () {
+
+      // --- Custom Validation Methods ---
+
+      $.validator.addMethod("lettersOnly", function (value, element) {
+        return this.optional(element) ||/^[A-Za-z]+(?: [A-Za-z]+)*$/.test(value.trim());
+      }, "Only letters allowed.");
+
+      $.validator.addMethod("numbersOnly", function (value, element) {
+        return this.optional(element) || /^[0-9]+$/.test(value.trim());
+      }, "Only digits are allowed.");
+
+      $.validator.addMethod("validDate", function (value, element) {
+        if (this.optional(element)) return true;
+        const match = /^(\d{2})\/(\d{2})\/(\d{4})$/.exec(value);
+        if (!match) return false;
+        const d = parseInt(match[1], 10),
+          m = parseInt(match[2], 10) - 1,
+          y = parseInt(match[3], 10);
+        const date = new Date(y, m, d);
+        return date.getFullYear() === y && date.getMonth() === m && date.getDate() === d;
+      }, "Please enter a valid date (DD/MM/YYYY).");
+
+      // --- Form Validation ---
+
+      const validator = $("form[name='register']").validate({
+        rules: {
+          sname: { required: true, lettersOnly: true },
+          pob: { required: true, lettersOnly: true },
+          fname: { required: true, lettersOnly: true },
+          mname: { required: true, lettersOnly: true },
+          resiAdd: { required: true},
+          city: { required: true, lettersOnly: true },
+          state: { required: true, lettersOnly: true },
+          lastSchoolAdd: { required: true },
+          chNo: { required: true, numbersOnly: true },
+          pincode: { required: true, minlength: 6, numbersOnly: true },
+          phone: { required: true, minlength: 10, numbersOnly: true },
+          phoneO: { required: true, minlength: 10, numbersOnly: true },
+          email: { required: true, email: true },
+          focc: { required: true },
+          oAdd: { required: true },
+          lGuardian: { required: true, lettersOnly: true },
+          nationality: { required: true, lettersOnly: true },
+          lastSchool: { required: true, lettersOnly: true },
+          rank: { required: true, numbersOnly: true },
+
+
+          // CASH
+          cashAmount: {
+            required: function () {
+              return $("input[name='payment']:checked").val() === "CASH";
+            },
+            numbersOnly: true
+          },
+
+          // CHEQUE
+          chdate: {
+            required: function () {
+              return $("input[name='payment']:checked").val() === "CHEQUE";
+            },
+            validDate: true
+          },
+          bankName: {
+            required: function () {
+              return $("input[name='payment']:checked").val() === "CHEQUE";
+            },
+            lettersOnly: true
+          },
+          chBranch: {
+            required: function () {
+              return $("input[name='payment']:checked").val() === "CHEQUE";
+            },
+            lettersOnly: true
+          },
+          chAmount: {
+            required: function () {
+              return $("input[name='payment']:checked").val() === "CHEQUE";
+            },
+            numbersOnly: true
+          },
+
+          // DD
+          ddno: {
+            required: function () {
+              return $("input[name='payment']:checked").val() === "DD";
+            },
+            numbersOnly: true
+          },
+          dd: {
+            required: function () {
+              return $("input[name='payment']:checked").val() === "DD";
+            },
+            lettersOnly: true
+          },
+          ddDate: {
+            required: function () {
+              return $("input[name='payment']:checked").val() === "DD";
+            },
+            validDate: true
+          },
+          ddBank: {
+            required: function () {
+              return $("input[name='payment']:checked").val() === "DD";
+            },
+            lettersOnly: true
+          },
+          ddName: {
+            required: function () {
+              return $("input[name='payment']:checked").val() === "DD";
+            },
+            lettersOnly: true
+          },
+          ddBranch: {
+            required: function () {
+              return $("input[name='payment']:checked").val() === "DD";
+            },
+            lettersOnly: true
+          },
+          ddAmount: {
+            required: function () {
+              return $("input[name='payment']:checked").val() === "DD";
+            },
+            numbersOnly: true
+          }
+
+        },
+
+        messages: {
+          // for custom massage...
+        },
+
+        errorPlacement: function () {
+          return false;
+        },
+
+        showErrors: function (errorMap, errorList) {
+          $("small.error").html('');
+          for (let name in errorMap) {
+            $(`small[for="${name}"]`).html(errorMap[name]);
+          }
+        },
+
+        submitHandler: function (form) {
+          form.submit();	
+        },
+	
+
+
+})
+
+		// validator logic end...
+       $("#formReset").on("click",function(){
+	 $("small.error").html('');
+	 validator.resetForm();
+
+      });
+
+
+
+
+
+      // --- Payment Radio Logic ---
+      const cash = document.querySelectorAll('.cash-payment');
+      const cheque = document.querySelectorAll('.cheque-payment');
+      const dd = document.querySelectorAll('.dd-payment');
+
+      function resetFields(group, enable) {
+        group.forEach(el => {
+          el.disabled = !enable;
+          if (!enable) {
+            el.value = "";
+            $(`small[for="${el.name}"]`).html('');
+          }
+        });
+      }
+
+      $("input[name='payment']").on("change", function () {
+        const value = this.value;
+        resetFields(cash, value === "CASH");
+        resetFields(cheque, value === "CHEQUE");
+        resetFields(dd, value === "DD");
+      });
+    });
+
+      
+
+
+
+
+  </script>
+</body>
+
+</html>

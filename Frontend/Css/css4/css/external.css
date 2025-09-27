@@ -1,0 +1,229 @@
+:root{
+	--primary-color:rgba(237, 232, 245, 1);
+	--secondary-color:rgba(173, 187, 218, 1);
+	--card-color:rgba(112, 145, 230, 1);
+	--icon-color:rgba(137, 151, 196, 1);
+	--solid-color:rgba(61, 82, 160, 1);
+}
+::-moz-selection {
+    background-color:	#3281a8;
+    color: #fff;
+    -webkit-text-fill-color: #fff;
+}
+
+::-webkit-selection {
+    background-color: #3281a8;
+    color:#fff;
+    -webkit-text-fill-color: #fff;
+}
+*{
+	margin:0;
+	padding:0;
+	box-sizing:border-box;
+}
+
+body{
+	background-color:rgba(237, 232, 245, 0.9);
+	min-height:100vh;
+	width:100vw;
+}
+.container{
+	height:100vh;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	gap:15px;
+	
+}
+.sub-section{
+	width:30%;
+	min-min-height:40%;
+	background-color:#fff;
+	box-shadow: rgba(136, 165, 191, 0.48) 6px 2px 16px 0px, rgba(255, 255, 255, 0.8) -6px -2px 16px 0px;
+	border-radius:10px;
+	transition:all 1s;
+	
+
+}
+
+.glass-effect{
+background: rgba(255,255,255,0.5);
+-webkit-backdrop-filter: blur(10px);
+backdrop-filter: blur(10px);
+border: 1px solid rgba(255,255,255,0.25);
+}
+.glass-effect::selection {
+    background-color: #FDD33C;
+    color: #101010;
+    -webkit-text-fill-color: #101010;
+}
+.container > :first-child:hover {
+	transform:translateY(10px) rotate(3deg);
+	
+	
+}
+
+/*
+.container > :first-child + .sub-section:hover{
+	transform:translateZ(10px) rotate(3deg);
+	
+}*/
+
+.container > :first-child + .sub-section  + .sub-section:hover{
+	transform:translateX(10px) rotate(3deg);
+}
+.head{
+	padding:10px;
+	padding-bottom:0px;
+}
+
+.middle{
+	padding:10px;
+	padding-top:0;
+}
+.middle > p{
+	color:var(--icon-color);
+	text-shadow:1px 0px 0.8px var(--icon-color);
+}
+.middle > p:hover{
+	color:#111;
+	
+}
+.middle > p::first-letter{
+	color:var(--solid-color);
+	font-weight:bold;
+	font-size:24px;
+}
+
+.head > img{
+	width:100%;
+	min-min-height:10%;
+	border-radius:4px;
+	filter:blur(20px;)
+}
+
+.sub-section > h1{
+	
+}
+.heading{
+	font-size:28px;
+	margin:0;
+	padding:10px;
+	text-align:center;
+	padding-top:30px;
+}
+
+.center > p{
+	padding:10px;
+	padding-top:20px;
+	text-align:center;
+}
+
+.dark-mood{
+  background: var(--primary-color);
+  color:black;
+  position: relative;
+
+
+}
+@property --angle{
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+.dark-mood::after, .dark-mood::before{
+  content: '';
+  position: absolute;
+  min-height: 100%;
+  width: 100%;
+  background-image: conic-gradient(from var(--angle), #ff4545, #00ff99, #006aff, #ff0095, #ff4545);
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  z-index: -1;
+  padding: 3px;
+  border-radius: 10px;
+  animation: 3s spin linear infinite;
+}
+.top-heading{
+	margin:0;
+	padding-top:20px;
+	text-align:center;
+	
+}
+.dark-mood::before{
+  filter: blur(1.5rem);
+  opacity: 0.5;
+}
+@keyframes spin{
+  from{
+    --angle: 0deg;
+  }
+  to{
+    --angle: 360deg;
+  }
+}
+.bg-img{
+	background-image:url('https://picsum.photos/200/300');
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+.txt-color{
+color:black;
+text-align:center;
+padding:4px;
+text-shadow: 5px 1px 34px rgba(10, 224, 38, 1);
+}
+
+.masked-text {
+    font-size: 1em;
+    font-weight: bold;
+/*https://images.unsplash.com/photo-1732535725600-f805d8b33c9c?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D */
+    color: transparent;
+    background-image: url('https://plus.unsplash.com/premium_photo-1673697239981-389164b7b87f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8bmF0dXJlfGVufDB8fDB8fHww'); 
+    background-size: 200%; /* Enlarged for smooth animation */
+    background-position: 0 50%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: animate-background 5s infinite alternate linear;
+}
+
+@keyframes animate-background {
+    0% {
+        background-position: 0 50%;
+    }
+    100% {
+        background-position: 100% 50%;
+    }
+}
+
+
+/* fonts classes....*/
+.ubuntu-medium {
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.roboto-fonts {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+.between > p{
+	padding:10px;
+}
+.inter-fonts {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+font-variation-settings:
+    "wdth" 100;
+}

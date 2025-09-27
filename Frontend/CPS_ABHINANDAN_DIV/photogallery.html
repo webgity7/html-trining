@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Calcutta Public School > Photogallery </title>
+<link rel="stylesheet" href="css/style.css"/>
+<script src="js/jquery.js"></script>
+</head>
+<body>
+
+<!--main container-->
+<div class="container">
+
+<!-- top section [row-1] -->
+<div class="top-section">
+</div>
+
+<div class="modal d-flex justify-content-center align-items-center column">
+<div class="cross ">&times;</div>
+<div>
+<div class="leftBtn "><</div>
+<div class="rightBtn ">></div>
+</div>
+
+<div class="img-box"><img class="picture" src="" /></div>
+<div class="img-content"></div>
+</div>
+
+
+
+
+
+
+<!-- middle section [row-2] -->
+<div class="d-flex">
+
+<!--menu section -->
+<div class="menu second-menu-bg">
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="vision.html">Vision</a></li>
+<li><a href="history.html">History</a></li>
+<li><a href="location.html">Location</a></li>
+<li><a href="organisation.html">Organisation</a></li>
+<li><a href="curriculam.html">Curriculum</a></li>
+<li><a href="school-uniform.html">School Uniform</a></li>
+<li><a href="teaching-staff.html">Teaching Staff</a></li>
+<li><a href="facilities.html">Facilities</a></li>
+<li><a href="activities.html">Activities</a></li>
+<li><a href="rules.html">Rules</a></li>
+<li><a href="register.html">Register online</a></li>
+<li><a href="photogallery.html">Photogallery</a></li>
+<li><a href="contact-us.html">Contact Us</a></li>
+<li><a href="site-map.html">Site Map</a></li>
+</ul>
+</nav>
+</div>
+
+<div class="d-flex column">
+<div class="page-heading">
+<span class="headding-text">Photogallery</span>
+<span class="headding-border"></span>
+</div>
+
+<div class="page-content p-20 galleryPage" >
+
+<div>
+<h5 align="center">ANNUAL FUNCTION</h5><br/>
+<div class="d-flex justify-content-between">
+<div>
+<img class="pointer" src="images/stage.gif" alt="Lorem Ipsum" align="left"/>
+</div>
+<div>
+<img class="pointer" src="images/drama_4.gif" alt="Lorem Ipsum " align="right"/>
+</div>
+</div>
+</div>
+<br/>
+
+<div>
+<div  class="d-flex justify-content-between">
+<div>
+<img class="pointer" src="images/drama_3.gif" alt="Lorem Ipsum" align="left"/>
+</div>
+<div>
+<img class="pointer" src="images/dance.gif" alt="Lorem Ipsum" align="right"/>
+</div>
+</div>
+</div>
+<br/>
+
+<div>
+<div class="d-flex justify-content-between">
+<div class="d-flex align-items-center">
+<img class="pointer" src="images/drama2.gif" alt="Lorem Ipsum" align="left"/>
+</div>
+<div>
+<img class="pointer" src="images/boy.gif" alt="Lorem Ipsum" align="right"/>
+</div>
+</div>
+</div>
+<br/>
+
+
+<div>
+<h5 align="center">LABS</h5><br/>
+<div class="d-flex justify-content-between">
+<div>
+<img class="pointer" class="mb-16" alt="Lorem Ipsum" src="images/lab_3.gif" align="left"/>
+<h5 align="center">BIOLOGY LAB</h5>
+</div>
+<div>
+<img class="pointer" class="mb-16" alt="Lorem Ipsum" src="images/lab_6.gif" align="right"/>
+<h5 align="center">PHYSICS LAB</h5>
+</div>
+</div>
+</div>
+<br/>
+
+<div>
+<h5 align="center">RECTOR</h5><br/>
+<div class="d-flex justify-content-center">
+<div>
+<img alt="Lorem Ipsum" class="pointer" src="images/pricipal.gif" align="left"/>
+</div>
+</div>
+</div>
+
+
+
+
+
+<!---don't remove this three-->
+</div>
+</div>
+</div>
+<!-- end section    -->
+<div class="footer"><strong class="footer-text">Powered by <a href="https://www.google.com/" target="_blank" id="google-link">Google.com</a></strong></div>
+</div>
+
+<script>
+
+$(window).on("load",function() {
+	  $('.modal').css('visibility','hidden');
+});
+
+
+$(document).on('keydown', function(event) {
+  if (event.key === "Escape") {
+    $('.modal').css('visibility','hidden');
+  }
+});
+
+
+
+
+$(function(){
+
+//variables ready....	
+
+
+let img=[];
+let currentIndex=-1;
+
+
+//collect all information about images and store into array...
+
+$('img').each(function(){
+	if(!$(this).hasClass('picture')){
+		img.push({
+		src:$(this).attr('src'),
+		alt:$(this).attr('alt')});}
+});
+
+console.log(img)
+
+// don't repeat yourself
+ function checkArrow(currentIndex){
+		if(currentIndex=="0"){
+			$('.leftBtn').html('');
+			$('.rightBtn').html('>');
+			showImage(currentIndex);
+		
+		}else if(currentIndex==(img.length-1)){
+			$('.rightBtn').html('');
+			$('.leftBtn').html('<')
+			showImage(currentIndex);
+
+		}else{
+			$('.rightBtn').html('>');
+			$('.leftBtn').html('<');
+			showImage(currentIndex);
+		}
+}
+
+
+
+//images click event also done.....
+
+$('img').on('click',function(){
+		
+	if(!$(this).hasClass('picture')){
+		const clickedImgSrc=$(this).attr('src')
+		const clickedImgAlt=$(this).attr('alt')
+		currentIndex=img.findIndex(img=>img.src===clickedImgSrc);
+		checkArrow(currentIndex);
+		
+}
+})
+
+
+
+function showImage(index){
+	if(index>=0 && index<img.length){
+		$('.picture').attr("src",img[index].src);
+		$('.img-content').text(img[index].alt);
+		$('.modal').css('visibility','visible');
+	}
+}
+
+
+
+
+
+$('.rightBtn').on('click',function(){
+	currentIndex=currentIndex+1;
+	checkArrow(currentIndex);		
+
+})
+
+$('.leftBtn').on('click',function(){
+	currentIndex=currentIndex-1;
+	checkArrow(currentIndex);
+})
+
+
+
+
+$('.cross').on("click",function(){
+	$('.picture').attr('src','');
+	$('.img-content').text('')
+	$('.modal').css('visibility','hidden');
+})
+
+
+})
+
+
+
+
+
+
+
+
+</script>
+
+
+</body>
+</html>

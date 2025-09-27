@@ -1,0 +1,414 @@
+@font-face {
+  font-family: "wdxl-regular";
+  src:url("../fonts/wdx-regular.ttf") ;
+}
+
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body {font-family: Verdana, sans-serif;}
+p{color:#fff;font-size:13px;line-height:19px;}
+.container{
+	width:780px;
+	margin:auto;
+}
+
+.top-section{
+	background-image:url('../images/top.jpg');
+	height:108px;
+	width:780px;
+}
+
+.footer{
+	background-image:url('../images/bottom_img.jpg');
+	height:27px;
+	width:780px;
+}
+.pointer{
+	cursor:pointer;
+}
+
+#google-link{text-decoration:none;}
+
+#google-link:hover{color: #fff !important;}
+
+#google-link:visited{color:#111;}
+
+.footer-text{font-size:10px;color:#111;padding-left:20px;}
+
+.menu{
+	width:159px;
+	background-image:url('../images/left_link.jpg');
+}
+.home-menu-height{ height:299px;}
+.menu nav ul li{
+	list-style-type:none;
+	display:block;
+	height:19px;
+}
+
+.menu nav ul li a{
+	color:#F9D14A;
+	padding-left:19px;
+	text-decoration:none;
+	font-size:10px;
+	font-weight:bold;
+}
+.menu nav ul li a:hover{color: #fff !important;}
+.second-menu-bg{background-image:url('../images/extra.jpg');background-repeat: repeat-y;}
+.para{
+	font-size:13px;
+	color:#fff;
+	line-height:19px;
+}
+
+.text-hightlight{
+	color:#F9D14A;
+	font-weight:bold;
+}
+.text{
+	color:#fff;
+	font-size:13px;
+	line-height:16px;
+	
+}
+.error{
+	color:red;
+	font-weight:bold;
+	font-size:11px;
+	margin:1px 0;
+}
+.wdxl-regular {
+  font-family: "WDXL Lubrifont JP N", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/*=======================utility class==================*/
+.underline{text-decoration: underline;}
+.list-style-none{list-style-type:none;}
+/*=======================flex class==================*/
+
+.d-flex{
+	display:flex;
+}
+.row{
+	flex-direction: row;
+}
+.column{
+	flex-direction: column;
+}
+.border{border:1px solid red;}
+.align-items-end{align-items: end;}
+.justify-content-center{justify-content: center;}
+.justify-content-between{justify-content: space-between;}
+.justify-content-evenly{justify-content: space-evenly;}
+.align-items-center{align-items: center;}
+.align-items-start{align-items: start;}
+/*============================gapping======================*/
+.p-20{
+	padding:20px;
+}
+.m-10{
+	margin:10px;	
+}
+.gap-4{
+	gap:4px;
+}
+.mb{margin-bottom:19px;}
+.img-below-text{padding:10px 0;}
+.gap-2{gap:4px;}
+.gap-96{gap:96px;}
+.ml-40{margin-left:40px;}
+
+.gap-8{
+	gap:8px;
+}
+.mtb{
+	margin:2px 0px;
+}
+.mb-16{
+margin-bottom:16px;
+}
+
+.pl-70{
+padding-left:131px;
+}
+.pl-54{
+padding-left: 54px;
+}
+.gap-100{
+	gap:100px;
+}
+
+/*============================Image gaping Management=====================*/
+.uniImg-1{
+	margin-left:20px;
+}
+
+.modal{
+	width:780px;
+	height:400px;
+	background-color:#ccc;
+	position:fixed;
+	margin-top: 45px;
+	user-select:none;
+	visibility: hidden;
+
+	
+}
+.cross{
+	color:#fff;
+	font-weight:bolder;
+	font-size:40px;
+	position:absolute;
+	top:-9px;
+	right:-1px;
+	cursor:pointer;
+	font-family: "wdxl-regular";
+	
+}
+.leftBtn{
+	color:#fff;
+	position:absolute;
+	font-size:30px;
+	font-weight:bolder;
+	top:185px;
+	left:0;
+	cursor:pointer;
+	 font-family: "wdxl-regular";
+}
+
+.cross:hover{	color:#F9D04A;}
+
+.leftBtn:hover{	color:#F9D04A;}
+
+.rightBtn{
+	color:#fff;
+	position:absolute;
+	font-size:30px;
+	font-weight:bolder;
+	top:185px;
+	right:0;
+	cursor:pointer;
+	font-family: "wdxl-regular";
+}
+.rightBtn:hover{color:#F9D04A;}
+.img-box{
+	width:460px;
+	height:300px;
+	
+	
+	
+}
+.picture{
+	object-fit: contain;
+	width:100%;
+	height:100%;
+}
+.img-content{
+	width:460px;
+	height:300px;
+	font-size:30px;
+	height:30px;
+	margin-top:6px;	
+	text-align:center;
+	color:#fff;
+	font-weight:bold;
+	text-transform:capitalize;
+}
+
+/*=======================flex class end==================*/
+.content{
+	width:374px;
+	height:299px;
+	background-image:url('../images/bg_watermark.jpg');
+	padding:20px 12px;
+}
+
+.right{
+	width:247px;
+	height:299px;
+	background-image:url('../images/right_img.jpg');
+}
+
+/*================================= vision page======================*/
+.page-heading{
+	width:621px;
+	height:34px;
+	padding-left:12px;
+	background-color:#072E7D;
+	background-image: linear-gradient(to right,#06206D,#030F5B,#020854,#020854,#03115C,#042471,#082F7E);
+	display: flex;
+  	flex-direction: column;
+  	justify-content: center;
+}
+
+.headding-text{
+	display:block; 
+	font-size:14px; 
+	color:#FED744;
+	font-weight:bold;
+	padding-bottom:2px;
+	padding-left:6px;
+	
+}
+.headding-border{
+	display:block;background-image: linear-gradient(to right,rgba(247, 243, 243, 0.17), rgba(247, 243, 243, 0.7) ,rgba(247, 243, 243, 0.17)); border-radius: 50%; width:176px; height:1px; 
+}
+.page-content{
+	width:621px;
+	background-color:#111;
+	background-image:url('../images/bg_watermark2.jpg');
+	min-height:265px;
+}
+.hightlight{
+	color:#FED744;
+	font-weight:bold;
+	font-size:18px;
+}
+
+.para{
+	font-size:13px;
+	color:#fff;
+	line-height:19px;
+}
+/*================================= Teaching Staff======================*/
+
+
+
+/*================================= Organisation page======================*/
+h5,span,strong{
+	color:#fff;
+	font-size:13px;
+}
+
+ul{color:#fff;}
+
+.ulAlignment{padding-left:30px;}
+.liAlignment{padding-left:15px;}
+
+.chairman-img{
+	margin: 14px 10px 14px 10px;
+}
+.speach-img{
+	margin: 16px 0px 0px 30px;
+}
+/*=================================Register page======================*/
+input,textarea{
+width:200px;
+outline:none;
+}
+select{
+border-radius: unset;
+outline:none;
+border: 1px solid #ccc;
+}
+input:disabled{
+cursor: not-allowed;
+}
+.labels{
+	width:300px;
+}
+.cash-input{
+	width:67px;
+	height:20px;
+}
+.cheque-input{
+	width:67px;
+	height:20px;
+}
+.dd-input{
+	width:67px;
+	height:20px;
+}
+input[type="radio"]{
+width: initial;
+}
+
+button{
+border:1px solid #ccc;
+outline:none;
+border-radius:5px;
+}
+.contactHeadding{
+background-color:#A9C3F6;
+font-size:16px;
+color:#111;
+width:350px;
+padding:10px 0px;
+
+}
+
+.gmail-link{
+	text-decoration:none;
+	color:#fff;
+}
+.gmail-link:hover{
+	color:#F9CF47;
+
+}
+.mapHeadding{
+border-bottom:1px solid #111;
+width:450px;
+padding:8px 0;
+}
+.map h5{
+margin-bottom:5px;
+}
+.map h5 a{
+	color:#fff;
+	text-decoration:none;
+	
+}
+.map-index{
+text-decoration:none;
+color:#fff;
+}
+.map-index:hover{color:#F9CF47;}
+.map h5 a:hover{
+	color:#F9CF47;
+}
+
+/*=============background position fixing============*/
+.visionPage{
+	
+	background-position: 100% -90%;
+}
+.historyPage{
+	background-position: 95% 155%;
+}
+.locationPage{
+	background-position: 100% 680%;
+}
+.organisationPage{background-position: 100% 66%;
+}
+.curriculumPage{
+background-position: 100% -50%;}
+.schoolUniformPage{
+background-position: 100% -14%;
+}
+.teachingStaffPage{
+background-position: 100% 55%;
+}
+.facilitiesPage{
+background-position:100% 72%;
+}
+.activitiesPage{
+background-position:100% 25%;
+}
+.rulesPage{
+background-position:100% 33%;
+}
+.registerPage{
+background-position:100% 35%;
+}
+.galleryPage{
+background-position:100% 50%;
+}
+.contactPage{
+background-position:100% 40%;
+}
+.mapPage{
+background-position:100% 40%;
+}
